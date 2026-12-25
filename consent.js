@@ -3,13 +3,8 @@
 (function () {
   'use strict';
 
-  /* ======================================================================
-     GA4 MEASUREMENT ID: PLACEHOLDER. Replace G-XXXXXXXXXX with the real
-     Measurement ID (for example G-ABC1234567) once the GA4 property exists.
-     While the placeholder is in place, gtag.js is never loaded, but the
-     cookie banner still works.
-     ====================================================================== */
-  var GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+  /* GA4 Measurement ID (property 571578271) */
+  var GA_MEASUREMENT_ID = 'G-ZYM0JQ7QGC';
 
   var STORAGE_KEY = 'ff_cookie_consent';
   var CONSENT_VERSION = 1;
